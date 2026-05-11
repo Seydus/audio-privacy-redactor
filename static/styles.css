@@ -1,0 +1,139 @@
+.option-card {
+  display: grid;
+  gap: 0.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.875rem;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+}
+
+.option-card:hover {
+  border-color: rgba(255, 216, 77, 0.7);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.option-card:has(input:checked) {
+  border-color: #ffd84d;
+  background: rgba(255, 216, 77, 0.12);
+}
+
+.option-card span {
+  color: #fff;
+  font-weight: 800;
+}
+
+.option-card small {
+  color: #a1a1aa;
+  line-height: 1.35;
+}
+
+#dropzone.dragging {
+  border-color: #ffd84d;
+  background: rgba(255, 216, 77, 0.08);
+}
+
+.section-label {
+  margin-bottom: 0.65rem;
+  color: #18181b;
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.primary-link,
+.secondary-link,
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  min-height: 2.85rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.85rem;
+  padding: 0 1rem;
+  font-weight: 900;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 150ms ease, background 150ms ease, border-color 150ms ease;
+}
+
+.primary-link,
+.primary-button {
+  border: 1px solid #050505;
+  background: #050505;
+  color: #ffd84d;
+}
+
+.secondary-link,
+.secondary-button {
+  border: 1px solid rgba(5, 5, 5, 0.16);
+  background: #fff;
+  color: #050505;
+}
+
+.primary-link:hover,
+.secondary-link:hover,
+.primary-button:hover,
+.secondary-button:hover {
+  transform: translateY(-1px);
+}
+
+.chip {
+  border: 1px solid rgba(5, 5, 5, 0.12);
+  border-radius: 999px;
+  background: #fff;
+  color: #050505;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.75rem;
+  border: 1px solid rgba(5, 5, 5, 0.12);
+  border-radius: 0.95rem;
+  background: #fff;
+  padding: 0.75rem;
+}
+
+.timeline-row.empty {
+  grid-template-columns: 1fr;
+}
+
+.timeline-row strong {
+  color: #050505;
+  font-size: 0.85rem;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.timeline-row span {
+  min-width: 0;
+  color: #52525b;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+#transcript mark {
+  border-radius: 0.4rem;
+  background: rgba(255, 216, 77, 0.75);
+  color: #050505;
+  padding: 0.05rem 0.25rem;
+}
+
+audio {
+  max-width: 100%;
+  height: 2.6rem;
+}
+
+@media (max-width: 760px) {
+  .timeline-row {
+    grid-template-columns: 1fr;
+  }
+}
